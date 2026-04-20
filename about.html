@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | RentItNow</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      margin-bottom: 5rem;
+    }
+    
+    .about-layout-reverse {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      margin-bottom: 5rem;
+      direction: rtl;
+    }
+    
+    .about-layout-reverse > * {
+      direction: ltr; /* reset text direction for children */
+    }
+
+    .about-img {
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg);
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+    
+    @media (max-width: 768px) {
+      .about-layout, .about-layout-reverse {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        RentItNow
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="browse.html" class="nav-link">Browse</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="listings.html" class="btn btn-primary">My Listings</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header style="background: var(--surface); padding: 4rem 0; border-bottom: 1px solid var(--border);">
+    <div class="container text-center">
+      <h1 style="font-size: 3rem; margin-bottom: 1rem; color: var(--primary);">Redefining Ownership</h1>
+      <p style="font-size: 1.2rem; color: var(--text-muted); max-width: 700px; margin: 0 auto;">
+        RentItNow is building a sustainable, connected, and cost-effective community for everyone.
+      </p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container section">
+    
+    <!-- Section 1 -->
+    <div class="about-layout">
+      <div>
+        <h2 class="mb-2" style="font-size: 2.2rem;">What is RentItNow?</h2>
+        <p class="mb-3" style="font-size: 1.1rem; color: var(--text-muted);">
+          RentItNow is a peer-to-peer rental marketplace designed to make everyday items more accessible. We connect individuals who own rarely-used gear with those who need it for a short period.
+        </p>
+        <p class="mb-3" style="font-size: 1.1rem; color: var(--text-muted);">
+          <strong>Who is it for?</strong><br>
+          Whether you are a <strong>student</strong> needing a camera for a weekend project, a <strong>freelancer</strong> looking for temporary tech gear, or a <strong>local resident</strong> wanting to borrow a power drill without spending $150, RentItNow is designed for you.
+        </p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Students collaborating" class="about-img">
+      </div>
+    </div>
+
+    <!-- Section: Why Rent -->
+    <div style="background: var(--surface-alt); padding: 4rem; border-radius: var(--radius-lg); margin-bottom: 5rem;">
+      <h2 class="text-center mb-4" style="font-size: 2.2rem;">Why Rent Instead of Buy?</h2>
+      
+      <div class="feature-grid" style="margin-top: 0;">
+        <div class="feature-card" style="background: var(--surface);">
+          <div class="feature-icon">💰</div>
+          <h3 class="mb-2">Save Money</h3>
+          <p style="color: var(--text-muted);">Don't pay full price for items you'll only use once or twice. Pay a fraction of the cost by renting exactly when you need it.</p>
+        </div>
+        
+        <div class="feature-card" style="background: var(--surface);">
+          <div class="feature-icon">📈</div>
+          <h3 class="mb-2">Earn Passive Income</h3>
+          <p style="color: var(--text-muted);">Got equipment collecting dust? List it on RentItNow and turn your idle goods into a steady stream of extra cash.</p>
+        </div>
+        
+        <div class="feature-card" style="background: var(--surface);">
+          <div class="feature-icon">🌍</div>
+          <h3 class="mb-2">Reduce Waste</h3>
+          <p style="color: var(--text-muted);">Promote a circular economy. By sharing resources, we significantly cut down on manufacturing waste and carbon footprints.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="about-layout-reverse">
+      <div>
+        <h2 class="mb-2" style="font-size: 2.2rem;">How RentItNow Helps Communities</h2>
+        <p class="mb-3" style="font-size: 1.1rem; color: var(--text-muted);">
+          Our platform aims to solve a very real-world problem: hyper-consumerism and the lack of accessible tools. In dense environments like college campuses and urban neighborhoods, storage space is limited and budgets are tight.
+        </p>
+        <p class="mb-3" style="font-size: 1.1rem; color: var(--text-muted);">
+          By facilitating trusted local exchanges, RentItNow encourages neighbors and classmates to rely on each other. It fosters trust, builds local connections, and ensures everyone has access to the tools they need to succeed, create, and explore.
+        </p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Neighborhood community" class="about-img">
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <h3 style="color: var(--primary); margin-bottom: 0.5rem;">RentItNow</h3>
+      <p style="margin-bottom: 1rem;">A smart choice for your college lifestyle.</p>
+      <p>&copy; 2026 RentItNow. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

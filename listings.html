@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Listings & Dashboard | RentItNow</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        RentItNow
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="browse.html" class="nav-link">Browse</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="listings.html" class="btn btn-primary">My Listings</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container section" style="margin-top: 2rem; margin-bottom: 4rem;">
+    
+    <div class="form-card mb-4" style="max-width: 800px;">
+      <h2 class="mb-3">Section A: Add New Item</h2>
+      <p class="mb-4" style="color: var(--text-muted);">List your equipment to start earning passive income.</p>
+      
+      <form id="add-listing-form" onsubmit="handleAddListing(event)">
+        <!-- NO placeholder text inside these fields as per strict instructions -->
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="form-group">
+            <label for="item-name">Item Name</label>
+            <input type="text" id="item-name" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="item-price">Price per day ($)</label>
+            <input type="number" id="item-price" class="form-control" required>
+          </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="form-group">
+            <label for="item-contact">Contact Information</label>
+            <input type="text" id="item-contact" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="item-image">Upload Image</label>
+            <!-- Using file input. app.js handles fallback image if this isn't parsed. -->
+            <input type="file" id="item-image" class="form-control" accept="image/*" required style="padding: 0.6rem;">
+          </div>
+        </div>
+
+        <div class="form-group mb-4">
+          <label for="item-desc">Description</label>
+          <textarea id="item-desc" class="form-control" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="padding: 0.8rem 2rem; font-size: 1.1rem;">List Item</button>
+      </form>
+    </div>
+
+    <!-- Dashboards -->
+    <div class="dashboard-grid">
+      <!-- Section B: My Listed Items -->
+      <div class="form-card" style="margin: 0; max-width: none;">
+        <h2 class="mb-4">Section B: My Listed Items</h2>
+        <div id="my-listed-items">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Section C: My Rentals -->
+      <div class="form-card" style="margin: 0; max-width: none;">
+        <h2 class="mb-4">Section C: My Rentals</h2>
+        <div id="my-rentals">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <h3 style="color: var(--primary); margin-bottom: 0.5rem;">RentItNow</h3>
+      <p style="margin-bottom: 1rem;">A smart choice for your college lifestyle.</p>
+      <p>&copy; 2026 RentItNow. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

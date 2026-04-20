@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RentItNow | Rent Anything. Anytime.</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Specific Landing Page Styles */
+    .how-it-works {
+      background-color: var(--surface-alt);
+    }
+    .step-card {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+    }
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 1.5rem;
+      font-weight: 700;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        RentItNow
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="browse.html" class="nav-link">Browse</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="listings.html" class="btn btn-primary">My Listings</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <h1>Rent Anything. Anytime.</h1>
+      <p>Join the community of students and locals who are saving money by renting instead of buying. From tech gear to outdoor equipment, find what you need today.</p>
+      <div class="hero-actions">
+        <a href="browse.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 1rem 2rem;">Browse Items</a>
+        <a href="listings.html" class="btn btn-secondary" style="font-size: 1.1rem; padding: 1rem 2rem;">My Listings</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Featured Items -->
+  <section class="section container">
+    <h2 class="section-title">Featured Items</h2>
+    <div class="grid" id="featured-items">
+      <!-- Filled via app.js -->
+    </div>
+    <div class="text-center mt-4">
+      <a href="browse.html" class="btn btn-outline" style="padding: 0.8rem 2rem;">View All Items</a>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section how-it-works">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+        
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3 class="mb-2">Find an Item</h3>
+          <p style="color: var(--text-muted);">Browse our catalog of items available for rent in your local area.</p>
+        </div>
+        
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3 class="mb-2">Send Request</h3>
+          <p style="color: var(--text-muted);">Submit a quick request to the owner with your desired rental dates.</p>
+        </div>
+        
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3 class="mb-2">Pick Up & Enjoy</h3>
+          <p style="color: var(--text-muted);">Meet the owner, grab your item, and return it when you are done!</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <h3 style="color: var(--primary); margin-bottom: 0.5rem;">RentItNow</h3>
+      <p style="margin-bottom: 1rem;">A smart choice for your college lifestyle.</p>
+      <p>&copy; 2026 RentItNow. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
